@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"disableaccount-desc": "منتظماں کوں انفرادی کھاتے بند کرݨ دی اجازت ݙیندی ہے",
+	"right-disableaccount": "کھاتے بند کرو",
+	"action-disableaccount": "کھاتے بند کرو",
+	"disableaccount": "ورتن آلا کھاتہ بند کرو",
+	"disableaccount-user": "ورتن آلا ناں:",
+	"disableaccount-confirm": "ایہ ورتن آلا کھاتہ بند کرو۔\nورتن آلا لاگ ان، اپݨا پاس ورڈ ری سیٹ، یا ای میل اطلاعاں گھن کائنی سڳسی۔\nجے ورتن آلا ہݨ کتھائیں لاگ ان ہے، تاں اوہ فوراً لاگ آؤٹ تھی ویسی۔\n'''نوٹ کرو جو کھاتہ بند کرݨ سسٹم منتظم دی مداخلت بغیر واپس کائنی تھی سڳدا۔'''",
+	"disableaccount-mustconfirm": "تُہاکوں تصدیق کرݨی پوسی جو تساں ایہ کھاتہ بند کرݨا چاہندے وے۔",
+	"disableaccount-nosuchuser": "ورتن آلا کھاتہ \"$1\" موجود کائنی۔",
+	"disableaccount-success": "ورتن آلا کھاتہ \"$1\" مستقل بند کر ݙتا ڳئے۔",
+	"logentry-block-disableaccount": "$1 {{GENDER:$4|$3}} دا کھاتہ {{GENDER:$2|بند کیتا}}۔"
+}
